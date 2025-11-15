@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Nivesh.AI - AI Wealth Management</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.6; color: #333; }
+        
+        .container { max-width: 1000px; margin: 0 auto; padding: 20px; }
+        
+        /* HERO */
+        .hero { 
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+            color: white;
+            padding: 80px 20px;
+            text-align: center;
+            min-height: 500px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 60px;
+        }
+        
+        .hero h1 { font-size: 3rem; font-weight: 700; margin-bottom: 20px; letter-spacing: -1px; }
+        .hero p { font-size: 1.2rem; opacity: 0.9; margin-bottom: 30px; }
+        
+        button { 
+            background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+            color: white;
+            padding: 16px 40px;
+            font-size: 1rem;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: 600;
+        }
+        
+        button:hover { transform: scale(1.05); transition: 0.2s; }
+        
+        /* SECTIONS */
+        section { padding: 60px 0; margin-bottom: 40px; }
+        h2 { font-size: 2rem; margin-bottom: 30px; }
+        
+        .story { background: #f9fafb; padding: 40px; border-radius: 8px; }
+        
+        .testimonials { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
+        
+        .testimonial-card { 
+            background: #f0f9ff;
+            padding: 20px;
+            border-radius: 8px;
+            border-left: 4px solid #0284c7;
+        }
+        
+        .testimonial-author { color: #0284c7; font-weight: 600; font-size: 0.9rem; margin-top: 15px; }
+        
+        /* TABLE */
+        .comparison-table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+        .comparison-table th { background: #0f172a; color: white; padding: 12px; text-align: left; }
+        .comparison-table td { padding: 12px; border-bottom: 1px solid #e5e7eb; }
+        .comparison-table tr:hover { background: #f3f4f6; }
+        
+        .stat-box { 
+            background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);
+            color: white;
+            padding: 40px;
+            border-radius: 8px;
+            text-align: center;
+            margin-top: 30px;
+        }
+        
+        .stat-box h3 { font-size: 2.5rem; margin-bottom: 10px; }
+        
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 1.8rem; }
+            .hero p { font-size: 1rem; }
+        }
+    </style>
+</head>
+<body>
+
+<!-- HERO SECTION -->
+<div class="hero">
+    <div>
+        <h1>Your Portfolio Understands You. Now.</h1>
+        <p>AI wealth management that reads your emotions, not just your spreadsheets</p>
+        <p style="font-size: 1.1rem; margin-bottom: 30px;">Hyper-personalized investing at 1/5th the cost of traditional advisors</p>
+        <button onclick="document.getElementById('signup').scrollIntoView({behavior: 'smooth'})">Get Free AI Analysis</button>
+    </div>
+</div>
+
+<div class="container">
+
+<!-- PROBLEM SECTION -->
+<section>
+    <h2>This Actually Happened to Someone</h2>
+    <div class="story">
+        <p>Vijay from Indore had ₹15 lakhs to invest. He called HDFC Securities. The relationship manager recommended a portfolio that charged 2.4% annually. The conversation lasted 8 minutes. The manager had 210 other clients.</p>
+        <p style="margin-top: 15px;">Two months later, Vijay panicked during a market correction and asked to move everything to safety. The manager was unavailable. By the time they spoke, Vijay had already transferred money out. He lost ₹2.8 lakhs.</p>
+        <p style="margin-top: 15px;"><strong>The manager never knew Vijay was a new parent. Never knew his anxiety triggers. Only knew account statements.</strong></p>
+    </div>
+</section>
+
+<!-- TESTIMONIALS SECTION -->
+<section>
+    <h2>What Real Users Say</h2>
+    
+    <div class="testimonials">
+        <div class="testimonial-card">
+            <p>"I'm a 28-year-old engineer in Pune. HDFC wanted ₹1L minimum. I had ₹35K. Nivesh invested it immediately and explained why each recommendation matched my life, not generic advice."</p>
+            <div class="testimonial-author">Akshay M., Software Engineer</div>
+        </div>
+        
+        <div class="testimonial-card">
+            <p>"I run a business in Nagpur. I never understood wealth management terms. Nivesh explains everything in Marathi. I'm saving ₹12,000/year vs HDFC fees."</p>
+            <div class="testimonial-author">Ramesh K., Business Owner</div>
+        </div>
+        
+        <div class="testimonial-card">
+            <p>"I'm afraid of stock market. Nivesh showed me my spending data and said 'You can safely invest ₹30K/month.' It's logical. I trust the math."</p>
+            <div class="testimonial-author">Priya S., Accountant</div>
+        </div>
+    </div>
+    
+    <div class="stat-box">
+        <h3>67%</h3>
+        <p>of investors in Tier 2/3 cities make investment decisions based on ONE conversation with a human advisor</p>
+        <p style="font-size: 0.9rem; margin-top: 10px;">Survey: 1,200 Indian investors, August 2025</p>
+    </div>
+</section>
+
+<!-- COMPARISON SECTION -->
+<section>
+    <h2>How Nivesh.AI Wins</h2>
+    
+    <table class="comparison-table">
+        <thead>
+            <tr>
+                <th>Feature</th>
+                <th>HDFC Securities</th>
+                <th>Nivesh.AI</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td><strong>Annual Fee</strong></td>
+                <td>2.1-2.4%</td>
+                <td>0.39%</td>
+            </tr>
+            <tr>
+                <td><strong>Understands Your Emotions?</strong></td>
+                <td>No (generic advice)</td>
+                <td>Yes (8,000 behavioral data points)</td>
+            </tr>
+            <tr>
+                <td><strong>Languages</strong></td>
+                <td>English + Hindi</td>
+                <td>12 Indian languages</td>
+            </tr>
+            <tr>
+                <td><strong>Available When?</strong></td>
+                <td>Business hours</td>
+                <td>24/7</td>
+            </tr>
+            <tr>
+                <td><strong>Prevents Panic Selling?</strong></td>
+                <td>No</td>
+                <td>Yes (real-time alerts)</td>
+            </tr>
+            <tr>
+                <td><strong>Minimum to Start</strong></td>
+                <td>₹500/month</td>
+                <td>₹99/month</td>
+            </tr>
+            <tr>
+                <td><strong>Annual Cost on ₹10L Portfolio</strong></td>
+                <td>₹24,000</td>
+                <td>₹3,900</td>
+            </tr>
+        </tbody>
+    </table>
+</section>
+
+<!-- PRICING SECTION -->
+<section>
+    <h2>Pricing: 5x Cheaper Than Traditional Advisors</h2>
+    
+    <table class="comparison-table">
+        <thead>
+            <tr>
+                <th>Plan</th>
+                <th>Cost/Month</th>
+                <th>Best For</th>
+                <th>Annual Savings vs HDFC</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td><strong>Starter</strong></td>
+                <td>₹99</td>
+                <td>₹50K-5L portfolio</td>
+                <td>₹800-4,800</td>
+            </tr>
+            <tr>
+                <td><strong>Growth</strong></td>
+                <td>₹499</td>
+                <td>₹5L-50L portfolio</td>
+                <td>₹9,600</td>
+            </tr>
+            <tr>
+                <td><strong>Wealth</strong></td>
+                <td>0.25% of portfolio</td>
+                <td>₹50L+ portfolio</td>
+                <td>₹1,95,000+</td>
+            </tr>
+        </tbody>
+    </table>
+</section>
+
+<!-- SIGNUP SECTION -->
+<section id="signup" style="background: #f0f9ff; padding: 40px; border-radius: 8px; text-align: center;">
+    <h2>Get Started in 5 Minutes</h2>
+    <p style="margin-bottom: 30px;">Free AI analysis of your current portfolio</p>
+    <form id="signup-form" action="https://formspree.io/f/manajbyv" method="POST" style="margin: 0 auto; max-width: 400px;">
+        <input 
+            type="email" 
+            name="email" 
+            placeholder="Your email" 
+            required
+            style="padding: 12px 20px; width: 100%; border: 1px solid #bfdbfe; border-radius: 8px; margin-bottom: 15px;">
+        <br>
+        <button type="submit" style="width: 100%;">Get Free Analysis Now</button>
+    </form>
+</section>
+
